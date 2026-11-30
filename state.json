@@ -1718,6 +1718,33 @@
       "checked": "2026-11-30",
       "decision": "include",
       "reason": "Avviso agli studenti o alle famiglie senza restrizioni ad altre classi."
+    },
+    "50cafdf17f881713fea04307cec6d1de8308a1e88d5df08ebc7d06bc6912d350": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20183%20REFERENTI%20GARA%20NAZIONALE%20ELETTRONICA.pdf",
+      "title": "CIRC 183 REFERENTI GARA NAZIONALE ELETTRONICA.pdf",
+      "date": "2026-11-30T00:00:00+00:00",
+      "sha256": "1af111fee652ea92cc62c19d35eea508de3c036e59231c53b7702f2a57dad665",
+      "checked": "2026-11-30",
+      "decision": "review",
+      "reason": "Possibile interesse: i destinatari non sono chiari; verifica il PDF."
+    },
+    "c2c8c4006933e4784a5ff2d91e5e448661b448fa6a37e02dd5762d4146c213b9": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20182%20COORDINATORI%20SCIENZE%20SPERIMENTALI.pdf",
+      "title": "CIRC 182 COORDINATORI SCIENZE SPERIMENTALI.pdf",
+      "date": "2026-11-30T00:00:00+00:00",
+      "sha256": "14108772dff7f0792f06603a303f024f3ea3024d3ababf364b3f67792515b8d4",
+      "checked": "2026-11-30",
+      "decision": "review",
+      "reason": "Possibile interesse: i destinatari non sono chiari; verifica il PDF."
+    },
+    "4627c156690b4737c3585e6b8350de0b04021eed5ad666668c57b780f23120de": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20181%20SPOSTAMENTO%20AULA%20HACK%20-%20168.pdf",
+      "title": "CIRC 181 SPOSTAMENTO AULA HACK - 168.pdf",
+      "date": "2026-11-30T00:00:00+00:00",
+      "sha256": "4b922d0bb1183e7e7262c36a92625ef56fc6f71bd62d156edfaaaa23c464a9bf",
+      "checked": "2026-11-30",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altre classi specifiche."
     }
   },
   "initialized": true,
