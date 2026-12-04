@@ -1790,6 +1790,15 @@
       "checked": "2026-12-04",
       "decision": "include",
       "reason": "Il contenuto comprende le classi seconde o il biennio."
+    },
+    "e5a3347ed7820829b2dd8acafcd581c64960c062227a32aa2d1a76a9faaf7c14": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20189%20CLASSE%202CI%20-%20INCONTRO%20GENITORI%20DIRIGENZA.pdf",
+      "title": "CIRC 189 CLASSE 2CI - INCONTRO GENITORI DIRIGENZA.pdf",
+      "date": "2026-12-04T00:00:00+00:00",
+      "sha256": "d93c37a9b6638417da6b46ebed90e4560fac2c9809666c1cb67775f0a17b2b87",
+      "checked": "2026-12-04",
+      "decision": "exclude",
+      "reason": "Destinata ad altre classi specifiche."
     }
   },
   "initialized": true,
