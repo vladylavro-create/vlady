@@ -1799,6 +1799,15 @@
       "checked": "2026-12-05",
       "decision": "exclude",
       "reason": "Destinata ad altre classi specifiche."
+    },
+    "21ca71d942b7f3057e3af63ed895c29a954c06b8bfd878a13ff33bacdef1ac45": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20190%202%5E%20CONVOCAZIONE%20ASSEMBLEA%20PLENARIA%20CONSULTA%20PROVINCIALE%20DEGLI%20STUDENTI.pdf",
+      "title": "CIRC 190 2^ CONVOCAZIONE ASSEMBLEA PLENARIA CONSULTA PROVINCIALE DEGLI STUDENTI.pdf",
+      "date": "2026-12-05T00:00:00+00:00",
+      "sha256": "1b3e2c93c3f14216056dc359c350e707f532744a45b9ef1f7049f866def17f58",
+      "checked": "2026-12-05",
+      "decision": "exclude",
+      "reason": "Destinata ad altre classi specifiche."
     }
   },
   "initialized": true,
