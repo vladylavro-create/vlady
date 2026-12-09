@@ -1808,6 +1808,33 @@
       "checked": "2026-12-09",
       "decision": "exclude",
       "reason": "Destinata ad altre classi specifiche."
+    },
+    "9859634fbc012b8b483b4b4dfdeff49a4e5a803fd08ad0c68a845031c16dc363": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20193%20USCITE%20DIDATTICHE%20DEL%2011%20DICEMBRE%202026.pdf",
+      "title": "CIRC 193 USCITE DIDATTICHE DEL 11 DICEMBRE 2026.pdf",
+      "date": "2026-12-09T00:00:00+00:00",
+      "sha256": "db4b4daf997667bd819c2b703479e019b4dd2bcc53dd75013426c4c4a7b5c64a",
+      "checked": "2026-12-09",
+      "decision": "include",
+      "reason": "La 2FI è citata nel contenuto."
+    },
+    "f6d2aff1368d88e9094410fdbfa744821bbedd60e9059565aff19b5379bcb900": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20192%20USCITE%20DIDATTICHE%20DEL%2010%20DICEMBRE%202026.pdf",
+      "title": "CIRC 192 USCITE DIDATTICHE DEL 10 DICEMBRE 2026.pdf",
+      "date": "2026-12-09T00:00:00+00:00",
+      "sha256": "54b0fbfb47c2cdebae961a8197206e60755d7e03a5c53edadcb3340e59dd08ad",
+      "checked": "2026-12-09",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altre classi specifiche."
+    },
+    "89f6123d2c931ac4bef4e420c5a18384841312efc25401277897e16b8e875df8": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20191%20USCITE%20DIDATTICHE%20DEL%2009%20DICEMBRE%202026.pdf",
+      "title": "CIRC 191 USCITE DIDATTICHE DEL 09 DICEMBRE 2026.pdf",
+      "date": "2026-12-09T00:00:00+00:00",
+      "sha256": "f325cc093a8fb3900a37c9a3bc1796a7052ceb82b8240bf6e744d1c260031649",
+      "checked": "2026-12-09",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altre classi specifiche."
     }
   },
   "initialized": true,
