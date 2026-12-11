@@ -1862,6 +1862,24 @@
       "checked": "2026-12-11",
       "decision": "exclude",
       "reason": "Comunicazione organizzativa per il personale."
+    },
+    "6034420e35592cd03abf895c5b1bb68eb11e4cfc532de6297079e10e24e432cf": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20198%20USCITE%20DIDATTICHE%20DEL%2017_12_2026.pdf",
+      "title": "CIRC 198 USCITE DIDATTICHE DEL 17_12_2026.pdf",
+      "date": "2026-12-11T00:00:00+00:00",
+      "sha256": "697025cafe6e82fcc7f7d66dd6eaa5b94c22bbc0f08bc2882945128407e008cc",
+      "checked": "2026-12-11",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altre classi specifiche."
+    },
+    "3a0b97372d218a91c394e35a72795599047a6dd52fe6b336f923e9524aad536a": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20197%20SCIOPERO%2018%20DICEMBRE%202026.pdf",
+      "title": "CIRC 197 SCIOPERO 18 DICEMBRE 2026.pdf",
+      "date": "2026-12-11T00:00:00+00:00",
+      "sha256": "c175401024a19fa7b6ac6af972f9a6807ae8a7971b1ab4c732d54047246dbd88",
+      "checked": "2026-12-11",
+      "decision": "include",
+      "reason": "Il contenuto comprende le classi seconde o il biennio."
     }
   },
   "initialized": true,
