@@ -1880,6 +1880,51 @@
       "checked": "2026-12-14",
       "decision": "include",
       "reason": "Il contenuto comprende le classi seconde o il biennio."
+    },
+    "de9a9c0484bfbd19ac9ba526f7ded1ccade22abecabd3ce11be566789d138496": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20203%20CONVOCAZIONE%20DIPARTIMENTO%20LETTERE%20SOLO%20CLASSI%20QUINTE%20PER%20VIAGGIO%20A%20CRACOVIA.pdf",
+      "title": "CIRC 203 CONVOCAZIONE DIPARTIMENTO LETTERE SOLO CLASSI QUINTE PER VIAGGIO A CRACOVIA.pdf",
+      "date": "2026-12-14T00:00:00+00:00",
+      "sha256": "bd3bf6a014d06e411a65f17e7de481b4b3f44242840aa249d461f78e90affa85",
+      "checked": "2026-12-14",
+      "decision": "exclude",
+      "reason": "Destinata ad anni diversi dalla seconda."
+    },
+    "a3720599dd0bfc94cd2dd97993b88e924d1cf47c94e2c375854ca474e953d23d": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20202%20STAGE%20MATEMATICA%20A%20CAPO%20DI%20PONTE.pdf",
+      "title": "CIRC 202 STAGE MATEMATICA A CAPO DI PONTE.pdf",
+      "date": "2026-12-14T00:00:00+00:00",
+      "sha256": "4af8a326099c4f15509d5bd55f84a5727c1d7bb26a96fc3c653ba964b1cc3478",
+      "checked": "2026-12-14",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altre classi specifiche."
+    },
+    "13159a0a68cfd813e146f311924011a447a9a8255dc70b9926290f380d0845df": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20201%20PERCORSO%20DI%20FORMAZIONE%20IN%20CLASSE%20CON%20TERNA%20PER%20LE%20CLASSI%204AET%204BET%205AET%20%205BET.pdf",
+      "title": "CIRC 201 PERCORSO DI FORMAZIONE IN CLASSE CON TERNA PER LE CLASSI 4AET 4BET 5AET  5BET.pdf",
+      "date": "2026-12-14T00:00:00+00:00",
+      "sha256": "cf894c963ad7c953636ff70af16d6983d3cd7f608026b72815853b952ae7860a",
+      "checked": "2026-12-14",
+      "decision": "review",
+      "reason": "Possibile interesse: i destinatari non sono chiari; verifica il PDF."
+    },
+    "0ed7202979817a408f967537520e7a97f782b40ec782f0582e1fa71a5440e1b0": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20200%20PERCORSO%20DI%20FORMAZIONE%20ITALGAS%203AET%203BET%205AET%205BET.pdf",
+      "title": "CIRC 200 PERCORSO DI FORMAZIONE ITALGAS 3AET 3BET 5AET 5BET.pdf",
+      "date": "2026-12-14T00:00:00+00:00",
+      "sha256": "d8480fb87a30deb4d995a202e7310ce8ddd36a60eea76b06006aca4503151861",
+      "checked": "2026-12-14",
+      "decision": "exclude",
+      "reason": "Il contenuto riguarda altri anni di corso."
+    },
+    "505ea5b3b8a6197314482106e6aa2bd1fe8ddd99f59e60d9042a4c87be65966c": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20199%20RETTIFICA%20DOCENTI%20CONVOCAZIONE%20COORDINATORI%20DI%20DIPARTIMENTO%20DELLE%20DISCIPLINE%20IMPARTITE%20NELLE%20CLASSI%20PRIME.pdf",
+      "title": "CIRC 199 RETTIFICA DOCENTI CONVOCAZIONE COORDINATORI DI DIPARTIMENTO DELLE DISCIPLINE IMPARTITE NELLE CLASSI PRIME.pdf",
+      "date": "2026-12-14T00:00:00+00:00",
+      "sha256": "0d8899a0137951be12b9ae538dde90dd6d678f42ca29b32fccc2a0622cc2038c",
+      "checked": "2026-12-14",
+      "decision": "exclude",
+      "reason": "Destinata ad anni diversi dalla seconda."
     }
   },
   "initialized": true,
