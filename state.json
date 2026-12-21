@@ -1943,6 +1943,24 @@
       "checked": "2026-12-21",
       "decision": "include",
       "reason": "Il contenuto comprende le classi seconde o il biennio."
+    },
+    "35b43f3a8227dfa58dd814d335b41cc43c228971d2f069e3c053b89b100a5a7d": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20207%20SCIENZE%20SPERIMENTALI%20CONVOCAZIONE%20CONSIGLI%20CLASSI%20PRIME.pdf",
+      "title": "CIRC 207 SCIENZE SPERIMENTALI CONVOCAZIONE CONSIGLI CLASSI PRIME.pdf",
+      "date": "2026-12-21T00:00:00+00:00",
+      "sha256": "138b2912a08964dc0196f2299eace9bf74298cbd8df854e410841cd6389b931c",
+      "checked": "2026-12-21",
+      "decision": "exclude",
+      "reason": "Destinata ad anni diversi dalla seconda."
+    },
+    "6f5397c71b3bf928fa2d29c848b6ee6cb073efbc3493c12bd9db04cffe2024dd": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20206%20ORIENTAMENTO%20CLASSI%20SECONDE%20%E2%80%93%203%C2%B0%20STEP.pdf",
+      "title": "CIRC 206 ORIENTAMENTO CLASSI SECONDE – 3° STEP.pdf",
+      "date": "2026-12-21T00:00:00+00:00",
+      "sha256": "34930d742f601a2bf0c257e7972fca9f81d4e55c70f624b15977d6e2fc62cf1e",
+      "checked": "2026-12-21",
+      "decision": "include",
+      "reason": "Riguarda le classi seconde."
     }
   },
   "initialized": true,
