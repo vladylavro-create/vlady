@@ -1961,6 +1961,15 @@
       "checked": "2026-12-22",
       "decision": "include",
       "reason": "Riguarda le classi seconde."
+    },
+    "007131996c4d8f141f4d46daa11f21724f79de86941fd70ddcdc127034854294": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20208%20CONVOCAZIONE%20CONSIGLI%20DI%20CLASSE%20DI%20GENNAIO%20E%20ULTERIORI%20PRECISAZIONI.pdf",
+      "title": "CIRC 208 CONVOCAZIONE CONSIGLI DI CLASSE DI GENNAIO E ULTERIORI PRECISAZIONI.pdf",
+      "date": "2026-12-22T00:00:00+00:00",
+      "sha256": "6b4282a217a164d04b8e20cbc80585aea8905f3badaadf9eada23fcce478805d",
+      "checked": "2026-12-22",
+      "decision": "exclude",
+      "reason": "Destinatari: personale della scuola."
     }
   },
   "initialized": true,
