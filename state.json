@@ -1970,6 +1970,15 @@
       "checked": "2026-12-24",
       "decision": "exclude",
       "reason": "Destinatari: personale della scuola."
+    },
+    "7e7d50091015d8fd07c4e7622257762e4ada09feb2b23740f6a83426cf0b7e60": {
+      "url": "https://www.iiscastelli.edu.it/Documents/circolari/CIRC%20209%20AUGURI%20DI%20NATALE.pdf",
+      "title": "CIRC 209 AUGURI DI NATALE.pdf",
+      "date": "2026-12-24T00:00:00+00:00",
+      "sha256": "30d69744a0199a265dea39f4da5216d9ed39e8adec5afad7cdb39c5a03419f28",
+      "checked": "2026-12-24",
+      "decision": "review",
+      "reason": "Possibile interesse: i destinatari non sono chiari; verifica il PDF."
     }
   },
   "initialized": true,
